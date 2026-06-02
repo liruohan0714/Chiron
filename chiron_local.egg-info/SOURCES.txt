@@ -1,0 +1,6 @@
+README.md
+setup.py
+chiron_local.egg-info/PKG-INFO
+chiron_local.egg-info/SOURCES.txt
+chiron_local.egg-info/dependency_links.txt
+chiron_local.egg-info/top_level.txt
